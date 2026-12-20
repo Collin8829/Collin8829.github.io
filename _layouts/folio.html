@@ -16,7 +16,9 @@ layout: null
   <header id="top">
     <h1>{{ site.author.name }}</h1>
     <nav>
+      {% if page.show_news %}
       <a href="#-news"><span lang="en">News</span><span lang="zh">动态</span></a>
+      {% endif %}
       <a href="#-publications"><span lang="en">Papers</span><span lang="zh">论文</span></a>
       <a href="#-education"><span lang="en">Education</span><span lang="zh">教育</span></a>
       <button id="language" type="button" hidden>中文</button>

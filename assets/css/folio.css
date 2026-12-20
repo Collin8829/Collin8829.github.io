@@ -65,7 +65,7 @@ h1 {
   word-spacing: .035em;
   margin-left: -.035em;
 }
-nav, .links, footer, .resources {
+nav, .links, footer {
   display: flex;
   gap: 1.8rem;
   font: 455 .975rem/1.45 var(--sans);
@@ -91,7 +91,7 @@ nav a:hover, nav button:hover { color: var(--rust); }
 .chapter + .chapter, footer { border-top: 1px solid var(--rule); }
 .profile img { width: 76%; margin: .2rem 0 1.25rem; }
 .links { flex-direction: column; gap: .6rem; align-items: flex-start; }
-.links a, .resources a { text-underline-offset: .3em; }
+.links a { text-underline-offset: .3em; }
 .essay {
   font: 390 clamp(1.25rem, 1.8vw, 1.4rem)/1.48 var(--serif);
   letter-spacing: -.01em;
@@ -111,16 +111,38 @@ h3 {
   text-wrap: pretty;
 }
 h3 a { color: inherit; }
-h3 ~ p { margin-top: .62rem; }
+#-internships h3 ~ p { margin-top: .62rem; }
 .meta, .authors, dt {
   font: 420 .93rem/1.55 var(--sans);
   color: var(--muted);
 }
 .meta { margin: .23rem 0 .55rem; }
-.authors strong { font-weight: 600; color: var(--ink); }
-article + article { margin-top: 2.25rem; }
-.resources { gap: 1.35rem; margin-top: .8rem; font-size: .93rem; }
-.status { color: var(--muted); font-weight: 400; }
+
+/* Compact bibliography */
+.papers { margin: 0; padding-left: 1rem; }
+.papers li::marker { color: var(--muted); font-size: .8em; }
+.papers li + li { margin-top: 1.6rem; }
+.papers h3 { font-size: 1.32rem; font-weight: 530; text-wrap: balance; }
+.paper-links {
+  display: inline-flex;
+  align-items: center;
+  gap: .85rem;
+  margin-left: .35rem;
+  color: var(--rust);
+  font: 500 .9rem/1.45 var(--sans);
+  letter-spacing: 0;
+  vertical-align: .09em;
+}
+.paper-links svg {
+  width: 1.05rem;
+  height: 1.05rem;
+  vertical-align: -.16em;
+  margin-right: .3rem;
+}
+.authors { margin-top: .28rem; }
+.authors > * { white-space: nowrap; }
+.authors strong { font-weight: 640; color: var(--ink); }
+.venue { margin-top: .15rem; font: 510 .92rem/1.45 var(--sans); }
 .timeline { display: grid; grid-template-columns: max-content 1fr; gap: 1rem 1.65rem; }
 dt { padding-top: .16rem; font-variant-numeric: tabular-nums; }
 footer { justify-content: flex-end; padding: 1.8rem 0 3.5rem; }
@@ -151,6 +173,7 @@ html[lang="zh"] h2 { font: 600 1.3rem/1.5 var(--serif); }
   .timeline { column-gap: 1.15rem; }
   h2 { padding: 0; }
   h3 { font-size: 1.35rem; }
+  .papers h3 { font-size: 1.25rem; }
 }
 @media (max-width: 36rem) {
   header { display: block; padding: 2.35rem 0 1.35rem; }
@@ -161,7 +184,7 @@ html[lang="zh"] h2 { font: 600 1.3rem/1.5 var(--serif); }
   .profile img { width: min(39%, 8.4rem); }
   .profile { gap: 1.5rem; }
   .chapter { padding: 1.65rem 0 2rem; }
-  .timeline, article, #-internships { font-size: 1.15rem; }
+  .timeline, #-internships { font-size: 1.15rem; }
   .timeline { gap: .95rem 1rem; }
   .degrees { gap: .24rem; }
   dt { font-size: .9rem; }
@@ -178,5 +201,5 @@ html[lang="zh"] h2 { font: 600 1.3rem/1.5 var(--serif); }
   body { width: 100%; background: white; }
   header { padding: 0 0 1rem; }
   nav, footer { display: none; }
-  article, dd { break-inside: avoid; }
+  .papers li, dd { break-inside: avoid; }
 }

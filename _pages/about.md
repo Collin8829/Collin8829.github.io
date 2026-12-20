@@ -1,5 +1,6 @@
 ---
 layout: folio
+show_news: false
 permalink: /
 excerpt: "Yuxuan Ma’s research in speech and auditory signal processing, auditory attention decoding, speech separation, denoising, and target speaker extraction."
 redirect_from:
@@ -41,6 +42,7 @@ I am broadly interested in audio signal processing, including perceptual and dat
 </div>
 </section>
 
+{% if page.show_news %}
 <section class="chapter" id="-news">
   <h2><span lang="en">News</span><span lang="zh">近况</span></h2>
   <dl class="timeline">
@@ -65,6 +67,54 @@ I am broadly interested in audio signal processing, including perceptual and dat
     </dd>
   </dl>
 </section>
+{% endif %}
+
+<section class="chapter" id="-publications">
+  <h2><span lang="en">Publications</span><span lang="zh">论文</span></h2>
+  <ul class="papers">
+    <li>
+      <h3>Efficient and Reliable Sound Bubble Extraction for Hearables
+        <span class="paper-links">
+          <a href="https://arxiv.org/abs/2611.38867">arXiv</a>
+          <a href="https://heshulin.github.io/rc-tf-skimnet-demo/">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H6a3 3 0 0 1-3-3zm18 0h-4v8h1a3 3 0 0 0 3-3z"/>
+            </svg>Demo</a>
+        </span>
+      </h3>
+      <p class="authors"><span>Shulin He</span>, <span>Tongtao Ling</span>, <span>Pengjie Shen</span>, <strong>Yuxuan Ma</strong>, <span>Yue Qiao</span>, <span>Fan Fan</span>, <span>Zhong-Qiu Wang</span></p>
+      <p class="venue">arXiv 2026</p>
+    </li>
+    <li>
+      <h3>Ear-Acoustic Authentication: Binaural Robustness Against Playback Attacks
+        <a class="paper-links" href="https://doi.org/10.1007/978-981-92-6834-4_18" aria-label="DOI for Ear-Acoustic Authentication">DOI</a>
+      </h3>
+      <p class="authors"><span>Tongxi Chen</span>, <span>Yanyu Lu</span>, <strong>Yuxuan Ma</strong>, <span>Weizhi Meng</span>, <span>Wenjuan Li</span></p>
+      <p class="venue">ICICS 2026</p>
+    </li>
+    <li>
+      <h3>Multi-Scale Physiologically-Motivated Alignment for Auditory Attention Decoding
+        <a class="paper-links" href="https://doi.org/10.1109/ICASSP55912.2026.11462957" aria-label="DOI for Multi-Scale Physiologically-Motivated Alignment">DOI</a>
+      </h3>
+      <p class="authors"><strong>Yuxuan Ma</strong>, <span>Xiaoke Yang</span>, <span>Tongxi Chen</span>, <span>Jun Xue</span>, <span>Jinqiu Sang</span></p>
+      <p class="venue">ICASSP 2026</p>
+    </li>
+    <li>
+      <h3>Blink-Based Biometric Identification Using Wearable EEG Under Fatigue and Effort Variations
+        <a class="paper-links" href="https://doi.org/10.1109/ICASSP55912.2026.11463363" aria-label="DOI for Blink-Based Biometric Identification">DOI</a>
+      </h3>
+      <p class="authors"><span>Tongxi Chen</span>, <strong>Yuxuan Ma</strong>, <span>Yanyu Lu</span>, <span>Chuanrui Cui</span>, <span>Weizhi Meng</span></p>
+      <p class="venue">ICASSP 2026</p>
+    </li>
+    <li>
+      <h3>HERMES: Heterogeneous Mixture of Experts Based on Segments for Auditory Attention Decoding
+        <a class="paper-links" href="https://doi.org/10.1007/978-981-95-0027-7_16" aria-label="DOI for HERMES">DOI</a>
+      </h3>
+      <p class="authors"><strong>Yuxuan Ma</strong>, <span>Jun Xue</span>, <span>Jinqiu Sang</span></p>
+      <p class="venue">ICIC 2025</p>
+    </li>
+  </ul>
+</section>
 
 <section class="chapter" id="-internships">
   <h2><span lang="en">Internships</span><span lang="zh">实习经历</span></h2>
@@ -73,45 +123,6 @@ I am broadly interested in audio signal processing, including perceptual and dat
     <h3><a href="https://www.goerdynamics.com/">GoerDynamics-Dynaudio Lab</a></h3>
     <p lang="en">Audio algorithm research, China. During my internship, I worked on end-to-end parametric equalizer prediction models for automotive audio systems, aiming to simplify and automate the manual sound tuning process. This work was carried out under the supervision of Technical Lead <a href="https://linkedin.com/in/jörg-lichtenstein-耀歌-b1a655187">Jörg Lichtenstein</a>.</p>
     <p lang="zh">在中国从事音频算法研究。在技术负责人 <a href="https://linkedin.com/in/jörg-lichtenstein-耀歌-b1a655187">Jörg Lichtenstein</a> 的指导下，我研究了用于车载音响系统的端到端参数均衡器预测模型，目标是简化手动调音过程并实现自动化。</p>
-  </div>
-</section>
-
-<section class="chapter" id="-publications">
-  <h2><span lang="en">Publications</span><span lang="zh">论文</span></h2>
-  <div>
-    <article>
-      <p class="meta">ICASSP 2026</p>
-      <h3>Multi-Scale Physiologically-Motivated Alignment for Auditory Attention Decoding</h3>
-      <p class="authors"><strong>Yuxuan Ma</strong>, etc.</p>
-      <p lang="en">We propose a method for the auditory attention decoding (AAD) match–mismatch paradigm that explicitly models the temporal latency between EEG and speech representations, enabling more accurate time alignment across modalities.</p>
-      <p lang="zh">在听觉注意力解码（AAD）的匹配与失配任务中，我们显式建模脑电与语音表征之间的时延，以提高跨模态时间对齐的精度。</p>
-      <div class="resources">
-        <span class="status"><span lang="en">Paper under review</span><span lang="zh">论文审稿中</span></span>
-        <a href="images/Alignment.jpg"><span lang="en">Figure</span><span lang="zh">查看配图</span></a>
-      </div>
-    </article>
-    <article>
-      <p class="meta">ICASSP 2026</p>
-      <h3>Ear-Acoustic Authentication with Personalized Music: Binaural Robustness against Playback Attacks</h3>
-      <p class="authors">Tongxi Chen, <strong>Yuxuan Ma</strong>, etc.</p>
-      <p lang="en">We explore the feasibility of ear-canal–based acoustic probing signals for continuous user authentication, and evaluate the system’s robustness against imitation attacks.</p>
-      <p lang="zh">我们探索利用耳道声学探测信号进行持续身份认证的可行性，并评估系统面对模仿攻击时的鲁棒性。</p>
-      <div class="resources">
-        <span class="status"><span lang="en">Paper under review</span><span lang="zh">论文审稿中</span></span>
-        <a href="images/EAR.png"><span lang="en">Figure</span><span lang="zh">查看配图</span></a>
-      </div>
-    </article>
-    <article>
-      <p class="meta">ICIC 2025</p>
-      <h3>HERMES: Heterogeneous Mixture of Experts Based on Segments for Auditory Attention Decoding</h3>
-      <p class="authors"><strong>Yuxuan Ma</strong>, Jun Xue, Jinqiu Sang</p>
-      <p lang="en">We investigate learning-based approaches for bridging the representation gap between EEG and speech modalities, aiming to improve cross-modal alignment and matching.</p>
-      <p lang="zh">我们研究如何利用学习方法缩小脑电和语音之间的表征差异，改善跨模态对齐与匹配。</p>
-      <div class="resources">
-        <a href="https://link.springer.com/chapter/10.1007/978-981-95-0027-7_16"><span lang="en">Paper</span><span lang="zh">论文</span></a>
-        <a href="images/HERMES.JPG"><span lang="en">Figure</span><span lang="zh">查看配图</span></a>
-      </div>
-    </article>
   </div>
 </section>
 
