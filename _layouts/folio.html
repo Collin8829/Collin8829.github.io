@@ -1,0 +1,43 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title | escape }} – Homepage</title>
+  <meta name="description" content="{{ page.excerpt | escape }}">
+  <link rel="icon" type="image/png" href="images/favicon-32x32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/folio.css">
+</head>
+<body>
+  <header id="top">
+    <h1>{{ site.author.name }}</h1>
+    <nav>
+      <a href="#-news"><span lang="en">News</span><span lang="zh">动态</span></a>
+      <a href="#-publications"><span lang="en">Papers</span><span lang="zh">论文</span></a>
+      <a href="#-education"><span lang="en">Education</span><span lang="zh">教育</span></a>
+      <button id="language" type="button" hidden>中文</button>
+    </nav>
+  </header>
+
+  <img class="coast" src="images/coast.jpg" width="2172" height="724" alt="">
+  <main>
+    {{ content }}
+  </main>
+  <footer>
+    <a href="#top"><span lang="en">Back to top</span><span lang="zh">回到顶部</span></a>
+  </footer>
+  <script>
+    const language = document.getElementById('language');
+    language.hidden = false;
+    language.addEventListener('click', () => {
+      const chinese = document.documentElement.lang === 'en';
+      document.documentElement.lang = chinese ? 'zh' : 'en';
+      language.textContent = chinese ? 'EN' : '中文';
+    });
+  </script>
+</body>
+</html>
