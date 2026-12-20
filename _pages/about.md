@@ -19,25 +19,17 @@ redirect_from:
   </aside>
 
 <div class="essay" lang="en" markdown="1">
-I will join the SUSTech Audio Intelligence Lab (SAIL) as a Ph.D. student, under the supervision of Prof. [Zhong-Qiu Wang](https://zqwang7.github.io/).
-My doctoral research will focus on speech processing in cocktail-party scenarios.
+I am currently a Ph.D. student at the SUSTech Audio Intelligence Lab (SAIL) under the supervision of Prof. [Zhong-Qiu Wang](https://zqwang7.github.io/).
+My doctoral research focuses on speech processing in cocktail-party scenarios.
 
-Previously, I was a Master’s student at the Technical University of Denmark, majoring in Electrical Engineering.
-During my M.Sc. studies, I was jointly supervised by Prof. [Jinqiu Sang](https://people.ucas.ac.cn/~0047330) from ECNU and Prof. [Jens Hjortkjær](https://orbit.dtu.dk/en/persons/jens-hjortkj%C3%A6r/) from DTU.
-
-My research interests lie in speech and auditory signal processing, with a particular focus on the Cocktail-Party Problem, including auditory attention decoding, speech separation, denoising, and target speaker extraction. I am also interested in extending these directions toward SpeechLLMs.
-
-I am broadly interested in audio signal processing, including perceptual and data-driven models for automotive audio systems. This interest is motivated by my long-standing passion for music. I welcome academic and industrial collaborations via [email](mailto:{{ site.author.email }}).
+I received my M.Sc. in Electrical Engineering from the Technical University of Denmark (DTU).
+My thesis was jointly supervised by Prof. [Jinqiu Sang](https://people.ucas.ac.cn/~0047330) (ECNU) and Prof. [Jens Hjortkjær](https://orbit.dtu.dk/en/persons/jens-hjortkj%C3%A6r/) (DTU).
 </div>
 
 <div class="essay" lang="zh" markdown="1">
-我即将加入南方科技大学音频智能实验室（SAIL），在 [Zhong-Qiu Wang](https://zqwang7.github.io/) 教授的指导下攻读博士学位，研究鸡尾酒会场景中的语音处理。
+我目前在南方科技大学音频智能实验室（SAIL）攻读博士学位，在 [Zhong-Qiu Wang](https://zqwang7.github.io/) 教授的指导下研究鸡尾酒会场景中的语音处理。
 
-此前，我在丹麦技术大学（DTU）攻读电气工程硕士学位，由华东师范大学的 [Jinqiu Sang](https://people.ucas.ac.cn/~0047330) 教授和丹麦技术大学的 [Jens Hjortkjær](https://orbit.dtu.dk/en/persons/jens-hjortkj%C3%A6r/) 教授共同指导。
-
-我的研究方向是语音与听觉信号处理，尤其关注鸡尾酒会问题，涉及听觉注意力解码、语音分离、降噪和目标说话人提取。我也希望将这些研究拓展到语音大语言模型（SpeechLLMs）。
-
-出于对音乐的长期热爱，我也关注更广泛的音频信号处理问题，包括用于车载音响系统的听觉感知模型和数据驱动模型。欢迎通过[邮件](mailto:{{ site.author.email }})联系我，探讨学术或产业合作。
+我在丹麦技术大学（DTU）获得了电气工程硕士学位。硕士论文由华东师范大学的 [Jinqiu Sang](https://people.ucas.ac.cn/~0047330) 教授和丹麦技术大学的 [Jens Hjortkjær](https://orbit.dtu.dk/en/persons/jens-hjortkj%C3%A6r/) 教授共同指导。
 </div>
 </section>
 
