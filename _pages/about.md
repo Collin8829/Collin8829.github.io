@@ -14,7 +14,6 @@ redirect_from:
     <div class="links">
       <a href="mailto:{{ site.author.email }}"><span lang="en">Email</span><span lang="zh">邮箱</span></a>
       <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
-      <a href="{{ site.author.alphaxiv }}">alphaXiv</a>
       <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a>
     </div>
   </aside>
