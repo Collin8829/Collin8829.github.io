@@ -118,31 +118,25 @@ h3 a { color: inherit; }
 }
 .meta { margin: .23rem 0 .55rem; }
 
-/* Compact bibliography */
+/* Give long paper titles the full text width. */
+#-publications { grid-template-columns: minmax(0, 1fr); gap: 1.45rem; }
 .papers { margin: 0; padding-left: 1rem; }
 .papers li::marker { color: var(--muted); font-size: .8em; }
 .papers li + li { margin-top: 1.6rem; }
-.papers h3 { font-size: 1.32rem; font-weight: 530; text-wrap: balance; }
-.paper-links {
-  display: inline-flex;
-  align-items: center;
-  gap: .85rem;
-  margin-left: .35rem;
-  color: var(--rust);
-  font: 500 .9rem/1.45 var(--sans);
-  letter-spacing: 0;
-  vertical-align: .09em;
-}
-.paper-links svg {
-  width: 1.05rem;
-  height: 1.05rem;
-  vertical-align: -.16em;
-  margin-right: .3rem;
-}
+.papers h3 { font-size: 1.24rem; font-weight: 530; text-wrap: wrap; }
 .authors { margin-top: .28rem; }
 .authors > * { white-space: nowrap; }
 .authors strong { font-weight: 640; color: var(--ink); }
-.venue { margin-top: .15rem; font: 510 .92rem/1.45 var(--sans); }
+.paper-links {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  margin-top: .24rem;
+  font: 510 .92rem/1.5 var(--sans);
+}
+.demo { display: inline-flex; align-items: center; gap: .3rem; }
+.demo svg { width: 1.05rem; height: 1.05rem; }
+
 .timeline { display: grid; grid-template-columns: max-content 1fr; gap: 1rem 1.65rem; }
 dt { padding-top: .16rem; font-variant-numeric: tabular-nums; }
 footer { justify-content: flex-end; padding: 1.8rem 0 3.5rem; }
@@ -173,7 +167,6 @@ html[lang="zh"] h2 { font: 600 1.3rem/1.5 var(--serif); }
   .timeline { column-gap: 1.15rem; }
   h2 { padding: 0; }
   h3 { font-size: 1.35rem; }
-  .papers h3 { font-size: 1.25rem; }
 }
 @media (max-width: 36rem) {
   header { display: block; padding: 2.35rem 0 1.35rem; }

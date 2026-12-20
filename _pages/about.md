@@ -73,45 +73,42 @@ I am broadly interested in audio signal processing, including perceptual and dat
   <h2><span lang="en">Publications</span><span lang="zh">论文</span></h2>
   <ul class="papers">
     <li>
-      <h3>Efficient and Reliable Sound Bubble Extraction for Hearables
-        <span class="paper-links">
-          <a href="https://arxiv.org/abs/2611.38867">arXiv</a>
-          <a href="https://heshulin.github.io/rc-tf-skimnet-demo/">
-            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H6a3 3 0 0 1-3-3zm18 0h-4v8h1a3 3 0 0 0 3-3z"/>
-            </svg>Demo</a>
-        </span>
-      </h3>
+      <h3>Low-Complexity Multi-Channel Target Speaker Extraction on Hearables with Seamless Speaker Enrollment</h3>
+      <p class="authors"><span>Tongtao Ling</span>, <span>Pengjie Shen</span>, <span>Shulin He</span>, <strong>Yuxuan Ma</strong>, <span>Yue Qiao</span>, <span>Fan Fan</span>, <span>Zhong-Qiu Wang</span></p>
+      <p class="paper-links">
+        <a class="venue" href="https://arxiv.org/abs/2612.18019">arXiv 2026</a>
+        <a class="demo" href="https://rickltt.github.io/seamless_tse/">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H6a3 3 0 0 1-3-3zm18 0h-4v8h1a3 3 0 0 0 3-3z"/>
+          </svg>Demo</a>
+      </p>
+    </li>
+    <li>
+      <h3>Efficient and Reliable Sound Bubble Extraction for Hearables</h3>
       <p class="authors"><span>Shulin He</span>, <span>Tongtao Ling</span>, <span>Pengjie Shen</span>, <strong>Yuxuan Ma</strong>, <span>Yue Qiao</span>, <span>Fan Fan</span>, <span>Zhong-Qiu Wang</span></p>
-      <p class="venue">arXiv 2026</p>
+      <p class="paper-links">
+        <a class="venue" href="https://arxiv.org/abs/2611.38867">arXiv 2026</a>
+        <a class="demo" href="https://heshulin.github.io/rc-tf-skimnet-demo/">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H6a3 3 0 0 1-3-3zm18 0h-4v8h1a3 3 0 0 0 3-3z"/>
+          </svg>Demo</a>
+      </p>
     </li>
     <li>
-      <h3>Ear-Acoustic Authentication: Binaural Robustness Against Playback Attacks
-        <a class="paper-links" href="https://doi.org/10.1007/978-981-92-6834-4_18" aria-label="DOI for Ear-Acoustic Authentication">DOI</a>
-      </h3>
-      <p class="authors"><span>Tongxi Chen</span>, <span>Yanyu Lu</span>, <strong>Yuxuan Ma</strong>, <span>Weizhi Meng</span>, <span>Wenjuan Li</span></p>
-      <p class="venue">ICICS 2026</p>
-    </li>
-    <li>
-      <h3>Multi-Scale Physiologically-Motivated Alignment for Auditory Attention Decoding
-        <a class="paper-links" href="https://doi.org/10.1109/ICASSP55912.2026.11462957" aria-label="DOI for Multi-Scale Physiologically-Motivated Alignment">DOI</a>
-      </h3>
+      <h3>Multi-Scale Physiologically-Motivated Alignment for Auditory Attention Decoding</h3>
       <p class="authors"><strong>Yuxuan Ma</strong>, <span>Xiaoke Yang</span>, <span>Tongxi Chen</span>, <span>Jun Xue</span>, <span>Jinqiu Sang</span></p>
-      <p class="venue">ICASSP 2026</p>
+      <p class="paper-links">
+        <span class="venue">ICASSP 2026</span>
+        <a href="https://doi.org/10.1109/ICASSP55912.2026.11462957" aria-label="DOI for Multi-Scale Physiologically-Motivated Alignment">DOI</a>
+      </p>
     </li>
     <li>
-      <h3>Blink-Based Biometric Identification Using Wearable EEG Under Fatigue and Effort Variations
-        <a class="paper-links" href="https://doi.org/10.1109/ICASSP55912.2026.11463363" aria-label="DOI for Blink-Based Biometric Identification">DOI</a>
-      </h3>
-      <p class="authors"><span>Tongxi Chen</span>, <strong>Yuxuan Ma</strong>, <span>Yanyu Lu</span>, <span>Chuanrui Cui</span>, <span>Weizhi Meng</span></p>
-      <p class="venue">ICASSP 2026</p>
-    </li>
-    <li>
-      <h3>HERMES: Heterogeneous Mixture of Experts Based on Segments for Auditory Attention Decoding
-        <a class="paper-links" href="https://doi.org/10.1007/978-981-95-0027-7_16" aria-label="DOI for HERMES">DOI</a>
-      </h3>
+      <h3>HERMES: Heterogeneous Mixture of Experts Based on Segments for Auditory Attention Decoding</h3>
       <p class="authors"><strong>Yuxuan Ma</strong>, <span>Jun Xue</span>, <span>Jinqiu Sang</span></p>
-      <p class="venue">ICIC 2025</p>
+      <p class="paper-links">
+        <span class="venue">ICIC 2025</span>
+        <a href="https://doi.org/10.1007/978-981-95-0027-7_16" aria-label="DOI for HERMES">DOI</a>
+      </p>
     </li>
   </ul>
 </section>
